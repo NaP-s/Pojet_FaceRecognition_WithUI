@@ -1,0 +1,9 @@
+# Poids et sorties : jamais versionnes
+models/
+loras/
+outputs/
+__pycache__/
+*.pyc
+*.safetensors
+*.ckpt
+.venv/

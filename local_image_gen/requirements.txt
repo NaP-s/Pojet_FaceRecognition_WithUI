@@ -1,0 +1,17 @@
+# Coeur diffusion
+torch>=2.1.0
+diffusers>=0.31.0
+transformers>=4.44.0
+accelerate>=0.33.0
+safetensors>=0.4.0
+sentencepiece>=0.2.0        # tokenizers T5 (SD3 / FLUX)
+protobuf>=4.25.0
+
+# Interface + images
+gradio>=4.44.0
+pillow>=10.0.0
+
+# Optionnel (decommenter selon le besoin)
+# peft>=0.12.0              # LoRA plus robustes
+# xformers                  # attention memory-efficient (CUDA uniquement)
+# bitsandbytes              # quantification 8/4 bits pour petites VRAM
